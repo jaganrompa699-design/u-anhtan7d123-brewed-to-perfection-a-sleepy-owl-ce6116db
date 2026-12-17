@@ -411,7 +411,7 @@ def draw():
     for gy in (892, 948, 996):
         cv.rect(0, gy, 1024, 4, hx("#7c4c28"), 120)
     # scattered coffee beans on the counter
-    for _ in range(16):
+    for _ in range(18):
         bx = 60 + rng.next() * 900
         by = 852 + rng.next() * 130
         if 540 < bx < 900 and by < 920:
@@ -534,7 +534,8 @@ def draw():
     draw_text(cv, "Z", 540, 196, 36, hx("#8a5a34"), 8, alpha=185)
     draw_text(cv, "Z", 584, 152, 27, hx("#8a5a34"), 7, alpha=145)
     # sparkles of quiet pride around the heart
-    for sx, sy, sr in ((540, 560, 22), (884, 560, 20), (812, 452, 16)):
+    for sx, sy, sr in ((540, 560, 22), (884, 560, 20), (812, 452, 16),
+                       (920, 660, 15)):
         cv.star(sx, sy, sr, hx("#f2c14e"), 235)
 
     return cv.downscale()
